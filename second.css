@@ -1,0 +1,11 @@
+.sticky {
+  background-color: green;
+  position: sticky;
+  top: 0;
+}
+
+.icon {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+}
